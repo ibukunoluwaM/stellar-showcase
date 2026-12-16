@@ -4,11 +4,18 @@ import { useRef } from "react";
 const categories = [
   {
     title: "Languages",
-    items: ["HTML", "CSS", "JavaScript", "TypeScript"],
+    items: ["HTML", "CSS", "JavaScript", "TypeScript", "C# (beginner)"],
   },
   {
     title: "Frameworks & Libraries",
-    items: ["React", "Tailwind CSS", "Next.js", "Vue.js"],
+    items: [
+      "React",
+      "Next.js",
+      "Vue.js",
+      "Tailwind CSS",
+      "TanStack Query",
+      "React Router",
+    ],
   },
   {
     title: "Platforms",

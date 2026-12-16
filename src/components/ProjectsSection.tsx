@@ -5,8 +5,16 @@ import convoAiImg from "@/assets/project-convo-ai.png";
 import fintechImg from "@/assets/project-fintech.png";
 import todoImg from "@/assets/project-todo.png";
 import universityImg from "@/assets/project-university.png";
+import prudentResourcesImg from "@/assets/prudentResources.png";
 
 const projects = [
+    {
+    title: "Prudent Resources",
+    description: "Live healthcare-staffing website connecting credentialed professionals with healthcare organisations. Built several pages alongside a senior frontend engineer.",
+    tech: ["Next.js", "React"], // add anything else you actually used
+    image: prudentResourcesImg,
+    link: "https://prudentresources.com/",
+  },
   {
     title: "Convo AI",
     description: "Full-stack chatbot web app with dynamic conversation history and a responsive messaging UI.",
@@ -24,7 +32,7 @@ const projects = [
   {
     title: "Todo App",
     description: "A React + Tailwind CSS task manager with full CRUD functionality, completion tracking, and localStorage persistence for offline support.",
-    tech: ["React", "Tailwind", "LocalStorage"],
+    tech: ["React", "Tailwind CSS", "LocalStorage", "CRUD", "TypeScript"],
     image: todoImg,
     link: "https://incandescent-starburst-3dd135.netlify.app/",
   },

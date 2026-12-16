@@ -4,9 +4,10 @@ import { ArrowDown } from "lucide-react";
 import Particles from "./Particles";
 
 const phrases = [
-  "Frontend Developer.",
-  "React Developer.",
+  "Software Engineer.",
+  "Frontend Engineer.",
   "WordPress Developer.",
+  "React & TypeScript Developer.",
 ];
 
 const HeroSection = () => {
@@ -16,25 +17,25 @@ const HeroSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [mouse, setMouse] = useState({ x: 0.5, y: 0.5 });
 
-  useEffect(() => {
-    const current = phrases[phraseIndex];
-    const speed = deleting ? 40 : 80;
+useEffect(() => {
+  const current = phrases[phraseIndex];
+  const speed = deleting ? 40 : 80;
 
-    if (!deleting && charIndex === current.length) {
-      setTimeout(() => setDeleting(true), 1800);
-      return;
-    }
-    if (deleting && charIndex === 0) {
-      setDeleting(false);
-      setPhraseIndex((i) => (i + 1) % phrases.length);
-      return;
-    }
+  if (!deleting && charIndex === current.length) {
+    const pause = setTimeout(() => setDeleting(true), 1800);
+    return () => clearTimeout(pause);
+  }
+  if (deleting && charIndex === 0) {
+    setDeleting(false);
+    setPhraseIndex((i) => (i + 1) % phrases.length);
+    return;
+  }
 
-    const timer = setTimeout(() => {
-      setCharIndex((c) => c + (deleting ? -1 : 1));
-    }, speed);
-    return () => clearTimeout(timer);
-  }, [charIndex, deleting, phraseIndex]);
+  const timer = setTimeout(() => {
+    setCharIndex((c) => c + (deleting ? -1 : 1));
+  }, speed);
+  return () => clearTimeout(timer);
+}, [charIndex, deleting, phraseIndex]);
 
   useEffect(() => {
     const handleMove = (e: MouseEvent) => {
@@ -131,7 +132,7 @@ const HeroSection = () => {
               animation: "gradient-shift 6s ease infinite",
             }}
           >
-            Ibukunoluwanimi Olateju
+            Ibukunoluwa Olateju
           </span>
         </motion.h1>
 

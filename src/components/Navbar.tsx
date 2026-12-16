@@ -21,12 +21,17 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-background/80 backdrop-blur-lg border-b border-border" : ""
+        scrolled
+          ? "bg-background/80 backdrop-blur-lg border-b border-border"
+          : ""
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="#" className="font-heading font-bold text-lg text-foreground tracking-tight">
-          Ibukunoluwa O.
+        <a
+          href="#"
+          className="font-heading font-bold text-lg text-foreground tracking-tight"
+        >
+          Ibukunoluwa Olateju.
         </a>
 
         {/* Desktop */}
@@ -52,6 +57,8 @@ const Navbar = () => {
         <button
           className="md:hidden text-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
+          aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
