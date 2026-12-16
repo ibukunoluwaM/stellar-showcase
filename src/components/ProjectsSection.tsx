@@ -15,13 +15,13 @@ const projects = [
     image: prudentResourcesImg,
     link: "https://prudentresources.com/",
   },
-  {
-    title: "Convo AI",
-    description: "Full-stack chatbot web app with dynamic conversation history and a responsive messaging UI.",
-    tech: ["React", "Node.js", "AI"],
-    image: convoAiImg,
-    link: "https://chatbot-triall.netlify.app/",
-  },
+{
+  title: "Convo AI",
+  description: "Chatbot web app with dynamic conversation history and a responsive messaging UI, integrating an API for responses.",
+  tech: ["React", "API Integration"],
+  image: convoAiImg,
+  link: "https://chatbot-triall.netlify.app/",
+},
   {
     title: "Fintech Dashboard",
     description: "A React.js web app for managing fintech operations, featuring multi-section navigation across Dashboard, Products, Analytics, Loans, and more — built with Vite and React Router.",

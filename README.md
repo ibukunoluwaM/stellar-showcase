@@ -67,7 +67,7 @@ npm run preview   # Preview the production build locally
 | Project | Description | Stack |
 | --- | --- | --- |
 | [Prudent Resources](https://prudentresources.com/) | Live healthcare-staffing website; I built several pages alongside a senior frontend engineer | Next.js, React |
-| [Convo AI](https://chatbot-triall.netlify.app/) | Chatbot web app with conversation history and a responsive messaging UI | React, Node.js |
+| [Convo AI](https://chatbot-triall.netlify.app/) | Chatbot web app with conversation history and a responsive messaging UI | React, API integration |
 | [Fintech Dashboard](https://lighthousefinances.netlify.app/) | Multi-section dashboard for fintech operations | React, Vite, React Router |
 | [Todo App](https://incandescent-starburst-3dd135.netlify.app/) | Task manager with full CRUD and localStorage persistence | React, TypeScript, Tailwind CSS |
 | [University Website](https://edufordwebsite-ibukunoluwa.netlify.app/) | Responsive website for prospective and current students | HTML, CSS, JavaScript |
